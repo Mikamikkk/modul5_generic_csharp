@@ -1,0 +1,15 @@
+C:\Users\ASUS\modul5_NIM\bin\Debug\net10.0\modul5_NIM.exe
+C:\Users\ASUS\modul5_NIM\bin\Debug\net10.0\modul5_NIM.deps.json
+C:\Users\ASUS\modul5_NIM\bin\Debug\net10.0\modul5_NIM.runtimeconfig.json
+C:\Users\ASUS\modul5_NIM\bin\Debug\net10.0\modul5_NIM.dll
+C:\Users\ASUS\modul5_NIM\bin\Debug\net10.0\modul5_NIM.pdb
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\modul5_NIM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\modul5_NIM.AssemblyInfoInputs.cache
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\modul5_NIM.AssemblyInfo.cs
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\modul5_NIM.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\modul5_NIM.sourcelink.json
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\modul5_NIM.dll
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\refint\modul5_NIM.dll
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\modul5_NIM.pdb
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\modul5_NIM.genruntimeconfig.cache
+C:\Users\ASUS\modul5_NIM\obj\Debug\net10.0\ref\modul5_NIM.dll
